@@ -1,0 +1,28 @@
+[package]
+name = "whither"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Snapshot a directory tree with content-defined chunking and explain where the disk space went between two snapshots."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/not0aag/where-did-my-disk-go"
+readme = "README.md"
+keywords = ["disk-usage", "fastcdc", "chunking", "deduplication", "du"]
+categories = ["command-line-utilities", "filesystem"]
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+fastcdc = "3.2"
+
+[profile.release]
+debug = 1
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
