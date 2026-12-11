@@ -8,6 +8,7 @@
 //! * [`snapshot`] stores what a scan saw in a compact, checksummed file;
 //! * [`diff`] classes every byte of two snapshots as new, copied, kept or freed
 //!   and rolls that up the directory tree;
+//! * [`report`] turns a diff into text.
 //!
 //! Content-defined chunking is what lets a diff recognise content that moved
 //! or shifted inside a file:
@@ -29,5 +30,6 @@
 
 pub mod cdc;
 pub mod diff;
+pub mod report;
 pub mod scan;
 pub mod snapshot;
