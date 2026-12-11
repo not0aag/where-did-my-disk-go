@@ -6,6 +6,8 @@
 //! * [`cdc`] cuts file contents into chunks with FastCDC;
 //! * [`scan`] walks a tree, chunks every file and hashes every chunk;
 //! * [`snapshot`] stores what a scan saw in a compact, checksummed file;
+//! * [`diff`] classes every byte of two snapshots as new, copied, kept or freed
+//!   and rolls that up the directory tree;
 //!
 //! Content-defined chunking is what lets a diff recognise content that moved
 //! or shifted inside a file:
@@ -26,5 +28,6 @@
 //! ```
 
 pub mod cdc;
+pub mod diff;
 pub mod scan;
 pub mod snapshot;
