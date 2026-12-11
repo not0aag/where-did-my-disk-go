@@ -7,6 +7,10 @@ updates:
     groups:
       cargo:
         patterns: ["*"]
+    ignore:
+      # Test-only oracle. 5.x needs Rust 1.87, above this crate's minimum.
+      - dependency-name: fastcdc
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
