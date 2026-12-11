@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="194" viewBox="0 0 1200 194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="8" y="22" font-size="14" fill="#222">rust-1.85.snap -&gt; rust-1.97.snap +128 MiB: 495 MiB to 623 MiB of content, +128 MiB on disk</text>
+<rect x="8" y="34" width="12" height="12" fill="#d95f02"/>
+<text x="24" y="44" fill="#333">new 616 MiB</text>
+<rect x="114.6" y="34" width="12" height="12" fill="#1b9e77"/>
+<text x="130.6" y="44" fill="#333">copied 6.37 MiB</text>
+<rect x="247.6" y="34" width="12" height="12" fill="#7570b3"/>
+<text x="263.6" y="44" fill="#333">moved out 6.62 MiB</text>
+<rect x="400.4" y="34" width="12" height="12" fill="#a6a6a6"/>
+<text x="416.4" y="44" fill="#333">freed 488 MiB</text>
+<rect x="0.00" y="64" width="661.96" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="661.96" y="64" width="6.84" height="28" fill="#1b9e77" fill-opacity="0.85"/>
+<rect x="668.80" y="64" width="7.11" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="675.90" y="64" width="524.10" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="0.00" y="64" width="1200.00" height="28" fill="none" stroke="#ffffff"><title>. +128 MiB</title></rect>
+<text x="4.00" y="76" fill="#111">.</text>
+<text x="4.00" y="88" fill="#222" font-size="10">+128 MiB</text>
+<rect x="1183.00" y="94" width="16.53" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="1199.53" y="94" width="0.00" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="1199.53" y="94" width="0.47" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="1183.00" y="94" width="17.00" height="28" fill="none" stroke="#ffffff"><title>share +15.0 MiB</title></rect>
+<rect x="1183.00" y="124" width="16.10" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="1199.10" y="124" width="0.00" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="1199.10" y="124" width="0.04" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="1183.00" y="124" width="16.14" height="28" fill="none" stroke="#ffffff"><title>share/doc +15.0 MiB</title></rect>
+<rect x="1179.95" y="94" width="1.63" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="1181.58" y="94" width="1.42" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="1179.95" y="94" width="3.05" height="28" fill="none" stroke="#ffffff"><title>libexec +206 KiB</title></rect>
+<rect x="1179.95" y="124" width="1.63" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="1181.58" y="124" width="1.42" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="1179.95" y="124" width="3.05" height="28" fill="none" stroke="#ffffff"><title>libexec/rust-analyzer-proc-macro-srv +206 KiB</title></rect>
+<rect x="140.79" y="94" width="552.29" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="693.08" y="94" width="6.84" height="28" fill="#1b9e77" fill-opacity="0.85"/>
+<rect x="699.92" y="94" width="7.11" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="707.03" y="94" width="472.92" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="140.79" y="94" width="1039.15" height="28" fill="none" stroke="#ffffff"><title>lib +73.7 MiB</title></rect>
+<text x="144.79" y="106" fill="#111">lib/</text>
+<text x="144.79" y="118" fill="#222" font-size="10">+73.7 MiB</text>
+<rect x="806.50" y="124" width="192.87" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="999.37" y="124" width="0.27" height="28" fill="#1b9e77" fill-opacity="0.85"/>
+<rect x="999.64" y="124" width="0.27" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="999.91" y="124" width="180.04" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="806.50" y="124" width="373.44" height="28" fill="none" stroke="#ffffff"><title>lib/rustlib +11.9 MiB</title></rect>
+<text x="810.50" y="136" fill="#111">rustlib/</text>
+<text x="810.50" y="148" fill="#222" font-size="10">+11.9 MiB</text>
+<rect x="644.81" y="124" width="157.94" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="802.74" y="124" width="3.76" height="28" fill="#1b9e77" fill-opacity="0.85"/>
+<rect x="644.81" y="124" width="161.70" height="28" fill="none" stroke="#ffffff"><title>lib/librustc_driver-a39fc8bf9e61dbb9.so +151 MiB</title></rect>
+<text x="648.81" y="136" fill="#111">librustc_driver-a39fc8…</text>
+<text x="648.81" y="148" fill="#222" font-size="10">+151 MiB</text>
+<rect x="502.99" y="124" width="2.42" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="505.40" y="124" width="139.40" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="502.99" y="124" width="141.82" height="28" fill="none" stroke="#ffffff"><title>lib/librustc_driver-77ea5bfe5f9d9ec5.so -132 MiB</title></rect>
+<text x="506.99" y="136" fill="#111">librustc_driver-77e…</text>
+<text x="506.99" y="148" fill="#222" font-size="10">-132 MiB</text>
+<rect x="298.69" y="124" width="201.49" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="500.18" y="124" width="2.81" height="28" fill="#1b9e77" fill-opacity="0.85"/>
+<rect x="298.69" y="124" width="204.30" height="28" fill="none" stroke="#ffffff"><title>lib/libLLVM.so.22.1-rust-1.97.0-stable +190 MiB</title></rect>
+<text x="302.69" y="136" fill="#111">libLLVM.so.22.1-rust-1.97.0-…</text>
+<text x="302.69" y="148" fill="#222" font-size="10">+190 MiB</text>
+<rect x="140.79" y="124" width="4.42" height="28" fill="#7570b3" fill-opacity="0.85"/>
+<rect x="145.22" y="124" width="153.47" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="140.79" y="124" width="157.90" height="28" fill="none" stroke="#ffffff"><title>lib/libLLVM.so.19.1-rust-1.85.0-stable -147 MiB</title></rect>
+<text x="144.79" y="136" fill="#111">libLLVM.so.19.1-rust-…</text>
+<text x="144.79" y="148" fill="#222" font-size="10">-147 MiB</text>
+<rect x="0.00" y="94" width="91.46" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="91.46" y="94" width="49.28" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="0.00" y="94" width="140.74" height="28" fill="none" stroke="#ffffff"><title>bin +39.3 MiB</title></rect>
+<text x="4.00" y="106" fill="#111">bin/</text>
+<text x="4.00" y="118" fill="#222" font-size="10">+39.3 MiB</text>
+<rect x="135.34" y="124" width="5.41" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="135.34" y="124" width="5.41" height="28" fill="none" stroke="#ffffff"><title>bin/rustfmt +5.03 MiB</title></rect>
+<rect x="109.55" y="124" width="13.38" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="122.93" y="124" width="12.41" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="109.55" y="124" width="25.78" height="28" fill="none" stroke="#ffffff"><title>bin/rustdoc +921 KiB</title></rect>
+<rect x="108.23" y="124" width="0.66" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="108.89" y="124" width="0.66" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="108.23" y="124" width="1.32" height="28" fill="none" stroke="#ffffff"><title>bin/rustc +2.50 KiB</title></rect>
+<rect x="85.22" y="124" width="23.01" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="85.22" y="124" width="23.01" height="28" fill="none" stroke="#ffffff"><title>bin/clippy-driver +21.4 MiB</title></rect>
+<rect x="81.40" y="124" width="3.82" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="81.40" y="124" width="3.82" height="28" fill="none" stroke="#ffffff"><title>bin/cargo-fmt +3.56 MiB</title></rect>
+<rect x="80.09" y="124" width="1.31" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="80.09" y="124" width="1.31" height="28" fill="none" stroke="#ffffff"><title>bin/cargo-clippy +1.22 MiB</title></rect>
+<rect x="0.00" y="124" width="43.88" height="28" fill="#d95f02" fill-opacity="0.85"/>
+<rect x="43.88" y="124" width="36.21" height="28" fill="#a6a6a6" fill-opacity="0.85"/>
+<rect x="0.00" y="124" width="80.09" height="28" fill="none" stroke="#ffffff"><title>bin/cargo +7.14 MiB</title></rect>
+<text x="4.00" y="136" fill="#111">cargo</text>
+<text x="4.00" y="148" fill="#222" font-size="10">+7.14 MiB</text>
+<text x="8" y="180" fill="#555">Width is bytes changed, split by kind of change. Hover a cell for its full path.</text>
+</svg>
