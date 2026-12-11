@@ -4,6 +4,7 @@
 //! The pieces, in the order data flows through them:
 //!
 //! * [`cdc`] cuts file contents into chunks with FastCDC;
+//! * [`scan`] walks a tree, chunks every file and hashes every chunk;
 //! * [`snapshot`] stores what a scan saw in a compact, checksummed file;
 //!
 //! Content-defined chunking is what lets a diff recognise content that moved
@@ -25,4 +26,5 @@
 //! ```
 
 pub mod cdc;
+pub mod scan;
 pub mod snapshot;

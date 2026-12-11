@@ -13,6 +13,7 @@ publish = false
 
 [dependencies]
 blake3 = "1.8"
+rayon = "1.12"
 
 [dev-dependencies]
 fastcdc = "3.2"
