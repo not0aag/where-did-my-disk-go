@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150">
+<rect width="1280" height="150" rx="10" fill="#16171b"/>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="160" y="66" font-size="40" font-weight="700" fill="#e69f00">3.0 GiB/s</text>
+<text x="160" y="98" font-size="17" fill="#e6e6e6">scanning a warm /usr</text>
+<text x="160" y="122" font-size="15" fill="#9a9ca3">4.54 GiB, 81,761 files, 4 cores</text>
+<line x1="320" y1="30" x2="320" y2="120" stroke="#34363d"/>
+<text x="480" y="66" font-size="40" font-weight="700" fill="#e69f00">0 bytes</text>
+<text x="480" y="98" font-size="17" fill="#e6e6e6">off from du -sB1</text>
+<text x="480" y="122" font-size="15" fill="#9a9ca3">5,123,026,944 bytes on /usr</text>
+<line x1="640" y1="30" x2="640" y2="120" stroke="#34363d"/>
+<text x="800" y="66" font-size="40" font-weight="700" fill="#e69f00">99.96%</text>
+<text x="800" y="98" font-size="17" fill="#e6e6e6">of a file still matched</text>
+<text x="800" y="122" font-size="15" fill="#9a9ca3">after a 1-byte insert; fixed blocks: 51%</text>
+<line x1="960" y1="30" x2="960" y2="120" stroke="#34363d"/>
+<text x="1120" y="66" font-size="40" font-weight="700" fill="#e69f00">570 KiB</text>
+<text x="1120" y="98" font-size="17" fill="#e6e6e6">snapshot of a 241 MiB tree</text>
+<text x="1120" y="122" font-size="15" fill="#9a9ca3">Go 1.24.7, 14,175 files</text>
+</g></svg>
