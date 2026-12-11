@@ -154,8 +154,6 @@ fn a_file_is_not_a_root() {
 #[cfg(unix)]
 mod unix {
     use super::*;
-    use std::ffi::OsStr;
-    use std::os::unix::ffi::OsStrExt;
 
     #[test]
     fn hard_links_count_once_and_symlinks_are_not_followed() {
@@ -171,16 +169,6 @@ mod unix {
         assert!(matches!(entry(&s, "photos-link").kind, Kind::Symlink));
         assert!(!s.entries.iter().any(|e| e.path.starts_with(b"photos-link/")));
         assert_eq!(s.totals().size, 300_000 * 2 + 500_000 + 9);
-    }
-
-    #[test]
-    fn names_need_not_be_utf8() {
-        let dir = TempDir::new("bytes");
-        let name = OsStr::from_bytes(b"caf\xe9.txt");
-        fs::write(dir.0.join(name), b"latin-1").unwrap();
-        let s = scan(&dir.0, options()).unwrap().snapshot;
-        assert!(s.entries.iter().any(|e| e.path == b"caf\xe9.txt"));
-        assert_eq!(Snapshot::decode(&s.encode()).unwrap(), s);
     }
 
     #[test]
@@ -205,7 +193,19 @@ mod unix {
 mod linux {
     use super::*;
     use std::io::{Seek, SeekFrom, Write};
+    use std::os::unix::ffi::OsStrExt;
     use std::process::Command;
+
+    /// Linux only: APFS on macOS refuses names that are not UTF-8.
+    #[test]
+    fn names_need_not_be_utf8() {
+        let dir = TempDir::new("bytes");
+        let name = std::ffi::OsStr::from_bytes(b"caf\xe9.txt");
+        fs::write(dir.0.join(name), b"latin-1").unwrap();
+        let s = scan(&dir.0, options()).unwrap().snapshot;
+        assert!(s.entries.iter().any(|e| e.path == b"caf\xe9.txt"));
+        assert_eq!(Snapshot::decode(&s.encode()).unwrap(), s);
+    }
 
     #[test]
     fn sparse_files_have_small_allocations() {
